@@ -2,6 +2,10 @@ const express = require("express")
 const cors = require("cors")
 const router = require("./routes/product")
 
+const connectDB = require("./config/db");
+
+connectDB();
+
 const PORT = process.env.PORT || 8000
 
 const app = express()
